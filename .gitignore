@@ -25,3 +25,6 @@ env/
 Thumbs.db
 
 test.py
+
+# Generated data
+kafka_producer/data/

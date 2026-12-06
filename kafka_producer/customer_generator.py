@@ -205,3 +205,9 @@ class CustomerGenerator:
         check_digit = (10 - (total % 10)) % 10
 
         return "".join(str(digit) for digit in digits) + str(check_digit)
+
+# customer = CustomerGenerator(4, 42, Path("./data/customer.csv"))
+
+# customers = customer.generate()
+
+# print(customers)

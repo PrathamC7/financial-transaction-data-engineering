@@ -168,3 +168,8 @@ class MerchantGenerator:
 
     def _is_blacklisted(self, index: int) -> bool:
         return index % 20 == 0
+
+
+# merchant = MerchantGenerator(10, 42, Path("./data/merchant.csv"))
+# merchants = merchant.generate()
+# print(merchants)
