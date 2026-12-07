@@ -39,5 +39,13 @@ THEN CONFIGURE THE PRODUCER in \kafka_producer
 pip install -r kafka_producer/requirements.txt 
 ```
 
+## **Optional(A) Consume the message as console_consumer**
+kafka-console-consumer.sh \
+  --bootstrap-server localhost:9092 \
+  --topic transactions \
+  --from-beginning \
+  --property print.key=true
+
+
 
 
