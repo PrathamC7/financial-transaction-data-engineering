@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 import pandas as pd
 import time
-
+# from CONSTANTS import FRAUD_WATCHLIST_PATH
 from datetime import datetime
 from pathlib import Path
 
