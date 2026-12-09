@@ -20,7 +20,7 @@ df.printSchema()
 
 
 bronze_df = df.select(
-    # kafka converts bytes of key value to readable json string
+    # Casting converts Kafka's binary data into strings
     col("key").cast("string").alias("key"),
     col("value").cast("string").alias("value"),
     col("topic"),
@@ -32,7 +32,7 @@ bronze_df = df.select(
 )
 bronze_df.printSchema()
 
-query = (bronze_df.coalesce(1).writeStream\
+query = (bronze_df.writeStream\
         .format("parquet")\
         .outputMode("append")\
         .option(
