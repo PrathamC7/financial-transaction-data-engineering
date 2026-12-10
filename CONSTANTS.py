@@ -1,0 +1,1 @@
+FRAUD_WATCHLIST_PATH = "./pipelines/bronze/fraud_watchlist/fraud_watchlist.csv"
