@@ -9,7 +9,7 @@ BASE_DIR = Path(__file__).resolve().parent
 SOURCE_PATH = BASE_DIR / "fraud_watchlist" / "source_data"
 
 spark = SparkSession.builder\
-        .appName("fraud watchlist")\
+        .appName("fraud watchlist bronze")\
         .getOrCreate()
 
 def main() : 
